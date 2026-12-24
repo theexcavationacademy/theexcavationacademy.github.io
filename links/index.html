@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Excavation Academy — Links</title>
+  <meta name="description" content="The Excavation Academy links: civil excavation training on Skool, 16 field tools with no signup and no card, and crew footage submissions. 26 years in construction, 18 running crews as a superintendent — Cody.">
+  <meta name="theme-color" content="#0A0A0A">
+  <link rel="canonical" href="https://theexcavationacademy.github.io/links/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="The Excavation Academy">
+  <meta property="og:title" content="The Excavation Academy — Links">
+  <meta property="og:description" content="Civil excavation training, 16 field tools, and crew footage submissions. 26 years in construction, 18 running crews as a superintendent — Cody.">
+  <meta property="og:url" content="https://theexcavationacademy.github.io/links/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="The Excavation Academy — Links">
+  <meta name="twitter:description" content="Civil excavation training, 16 field tools, and crew footage submissions. 26 years in construction, 18 running crews as a superintendent — Cody.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23FF0000'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial Black,Arial,sans-serif' font-size='22' font-weight='800' fill='%23FFFFFF'%3ET.E.A.%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --red: #FF0000;
+      --yellow: #FFF800;
+      --black: #0A0A0A;
+      --charcoal: #141414;
+      --white: #FFFFFF;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    button, a { font-family: inherit; }
+
+    html, body {
+      background: var(--black);
+      color: var(--white);
+      font-family: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-weight: 400;
+      line-height: 1.45;
+      min-height: 100%;
+    }
+
+    body {
+      min-height: 100dvh;
+      display: flex;
+      justify-content: center;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 460px;
+      padding: 28px 16px 40px;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--red);
+      color: var(--white);
+      font-family: "Barlow Condensed", system-ui, sans-serif;
+      font-weight: 800;
+      font-size: 18px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 8px 14px 6px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-family: "Barlow Condensed", system-ui, sans-serif;
+      font-weight: 900;
+      font-size: clamp(32px, 9vw, 42px);
+      line-height: 0.95;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--white);
+      margin-bottom: 12px;
+    }
+
+    .subtitle {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--white);
+      line-height: 1.45;
+      max-width: 360px;
+      margin: 0 auto;
+    }
+
+    .stack {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .card {
+      display: block;
+      width: 100%;
+      text-align: left;
+      text-decoration: none;
+      border: 0;
+      cursor: pointer;
+      padding: 20px 18px;
+      min-height: 88px;
+      transition: transform 0.12s ease, filter 0.12s ease;
+    }
+
+    .card:active { transform: scale(0.985); }
+
+    .card:focus-visible,
+    .btn:focus-visible,
+    .drawer-toggle:focus-visible {
+      outline: 3px solid var(--yellow);
+      outline-offset: 3px;
+    }
+
+    .card-label {
+      display: block;
+      font-family: "Barlow Condensed", system-ui, sans-serif;
+      font-weight: 800;
+      font-size: 26px;
+      line-height: 1.05;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .card-sub {
+      display: block;
+      margin-top: 8px;
+      font-family: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: 15px;
+      font-weight: 500;
+      line-height: 1.4;
+    }
+
+    .card-primary {
+      background: var(--red);
+      color: var(--white);
+    }
+
+    .card-secondary {
+      background: var(--yellow);
+      color: var(--black);
+    }
+
+    .card-dark {
+      background: var(--charcoal);
+      color: var(--white);
+      border: 2px solid var(--white);
+    }
+
+    .footage {
+      background: var(--charcoal);
+      border: 2px solid var(--white);
+    }
+
+    .drawer-toggle {
+      width: 100%;
+      background: transparent;
+      color: inherit;
+      border: 0;
+      text-align: left;
+      cursor: pointer;
+      padding: 20px 18px;
+      min-height: 88px;
+      font-family: inherit;
+    }
+
+    .drawer-toggle .hint {
+      display: block;
+      margin-top: 10px;
+      font-family: "Barlow Condensed", system-ui, sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--yellow);
+    }
+
+    .drawer {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.22s ease;
+    }
+
+    .footage.is-open .drawer {
+      grid-template-rows: 1fr;
+    }
+
+    .drawer-inner {
+      overflow: hidden;
+    }
+
+    .drawer-body {
+      padding: 0 18px 20px;
+      border-top: 1px solid var(--white);
+    }
+
+    .actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 16px 0 18px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 12px 10px;
+      font-family: "Barlow Condensed", system-ui, sans-serif;
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border: 0;
+      cursor: pointer;
+      text-align: center;
+    }
+
+    .btn-email {
+      background: var(--red);
+      color: var(--white);
+    }
+
+    .btn-copy {
+      background: var(--yellow);
+      color: var(--black);
+    }
+
+    .btn-copy.is-copied {
+      background: var(--white);
+      color: var(--black);
+    }
+
+    .include-title {
+      font-family: "Barlow Condensed", system-ui, sans-serif;
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--yellow);
+      margin-bottom: 10px;
+    }
+
+    .include-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .include-list li {
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.45;
+      color: var(--white);
+      padding-left: 22px;
+      position: relative;
+    }
+
+    .include-list li::before {
+      content: attr(data-n);
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-family: "Barlow Condensed", system-ui, sans-serif;
+      font-weight: 800;
+      color: var(--red);
+    }
+
+    .permission {
+      background: var(--black);
+      border: 1px solid var(--white);
+      padding: 12px;
+      margin: 10px 0 12px;
+      font-size: 13px;
+      line-height: 1.45;
+      color: var(--white);
+    }
+
+    .btn-permission {
+      width: 100%;
+      background: var(--white);
+      color: var(--black);
+      margin-bottom: 14px;
+    }
+
+    .note {
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1.45;
+      color: var(--white);
+    }
+
+    .footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--white);
+    }
+
+    .footer a {
+      color: var(--yellow);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .footer a:focus-visible {
+      outline: 3px solid var(--yellow);
+      outline-offset: 3px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    @media (min-width: 480px) {
+      .page { padding: 40px 20px 56px; }
+    }
+
+    @media (max-width: 360px) {
+      .actions { grid-template-columns: 1fr; }
+      .card-label { font-size: 23px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <div class="badge">T.E.A.</div>
+      <h1>The Excavation Academy</h1>
+      <p class="subtitle">26 years in construction, 18 running crews as a superintendent — Cody</p>
+    </header>
+
+    <div class="stack">
+      <a class="card card-primary" href="https://www.skool.com/the-excavation-academy-2540" target="_blank" rel="noopener noreferrer">
+        <span class="card-label">Enter The Excavation Academy</span>
+        <span class="card-sub">Civil excavation training, crew systems &amp; templates on Skool</span>
+      </a>
+
+      <a class="card card-secondary" href="https://theexcavationacademy.github.io/tea-tools/" target="_blank" rel="noopener noreferrer">
+        <span class="card-label">16 Field Tools</span>
+        <span class="card-sub">Slope, cut &amp; fill, compaction, truck loads &amp; shoring — no signup, no card</span>
+      </a>
+
+      <section class="footage" id="footage">
+        <button class="drawer-toggle" type="button" id="footageToggle" aria-expanded="false" aria-controls="footageDrawer">
+          <span class="card-label">Get Your Crew's Footage Featured</span>
+          <span class="card-sub">Heavy iron, pipe laying &amp; clean grade work — send us your raw clip</span>
+          <span class="hint" id="footageHint">Tap to send a clip</span>
+        </button>
+
+        <div class="drawer" id="footageDrawer">
+          <div class="drawer-inner">
+            <div class="drawer-body">
+              <div class="actions">
+                <a class="btn btn-email" href="mailto:civilexcavationservices@gmail.com?subject=T.E.A.%20Crew%20Footage%20Submission">Email Your Clip</a>
+                <button class="btn btn-copy" type="button" id="copyEmail" data-copy="civilexcavationservices@gmail.com">Copy Email</button>
+              </div>
+
+              <p class="include-title">Include these 3 things</p>
+              <ol class="include-list">
+                <li data-n="1">Optional: your name or handle for our file (equipment logos stay visible unless you ask us to blur them).</li>
+                <li data-n="2">One line of context: what's happening in this clip, and what's the #1 thing a green hand misses here?</li>
+                <li data-n="3">
+                  Permission line:
+                  <div class="permission" id="permissionLine">"I filmed this clip (and have the right to share it) and grant The Excavation Academy a perpetual, royalty-free, non-exclusive license to edit, remix, and publish it across social media and training content."</div>
+                  <button class="btn btn-permission" type="button" id="copyPermission" data-copy='"I filmed this clip (and have the right to share it) and grant The Excavation Academy a perpetual, royalty-free, non-exclusive license to edit, remix, and publish it across social media and training content."'>Copy Permission Line</button>
+                </li>
+              </ol>
+
+              <p class="note">Best clips: 10–30 sec raw, natural jobsite sound (no music, text, or watermarks), safe practices on screen.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="footer">
+      Follow <a href="https://www.tiktok.com/@theexcavationacademy" target="_blank" rel="noopener noreferrer">@theexcavationacademy</a> on <a href="https://www.tiktok.com/@theexcavationacademy" target="_blank" rel="noopener noreferrer">TikTok</a> &amp; <a href="https://www.instagram.com/theexcavationacademy/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </footer>
+  </main>
+
+  <div class="sr-only" id="copyStatus" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      var footage = document.getElementById("footage");
+      var toggle = document.getElementById("footageToggle");
+      var hint = document.getElementById("footageHint");
+      var status = document.getElementById("copyStatus");
+
+      toggle.addEventListener("click", function () {
+        var open = footage.classList.toggle("is-open");
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        hint.textContent = open ? "Tap to close" : "Tap to send a clip";
+      });
+
+      function fallbackCopy(text) {
+        var area = document.createElement("textarea");
+        area.value = text;
+        area.setAttribute("readonly", "");
+        area.style.position = "fixed";
+        area.style.left = "-9999px";
+        document.body.appendChild(area);
+        area.select();
+        var ok = false;
+        try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+        document.body.removeChild(area);
+        return ok;
+      }
+
+      function copyText(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          return navigator.clipboard.writeText(text).then(function () { return true; }).catch(function () {
+            return fallbackCopy(text);
+          });
+        }
+        return Promise.resolve(fallbackCopy(text));
+      }
+
+      function bindCopy(button, resetLabel) {
+        var timer = null;
+        button.addEventListener("click", function () {
+          copyText(button.getAttribute("data-copy")).then(function (ok) {
+            if (!ok) return;
+            button.textContent = "Copied!";
+            button.classList.add("is-copied");
+            status.textContent = "Copied!";
+            clearTimeout(timer);
+            timer = setTimeout(function () {
+              button.textContent = resetLabel;
+              button.classList.remove("is-copied");
+              status.textContent = "";
+            }, 1800);
+          });
+        });
+      }
+
+      bindCopy(document.getElementById("copyEmail"), "Copy Email");
+      bindCopy(document.getElementById("copyPermission"), "Copy Permission Line");
+    })();
+  </script>
+</body>
+</html>
